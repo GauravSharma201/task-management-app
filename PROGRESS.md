@@ -2,12 +2,22 @@
 
 ## Current status
 - **Phase:** 0 (Foundations)
-- **Milestone:** M1, monorepo, tooling and the Docker dev stack
-- **Next task:** Gaurav sets up the pnpm workspaces, TypeScript base config, ESLint and Prettier, Husky, and docker-compose with Postgres, Redis, RabbitMQ and Mailpit, then shares the files and the `docker compose ps` output for review.
+- **Milestone:** M1, Step 1.2 (root package.json)
+- **Next task:** create the root package.json and pin pnpm with the `packageManager` field.
 
 ## Roadmap
 **Phase 0: Foundations**
 - [ ] M1: Monorepo, tooling and the Docker dev stack
+  - [x] 1.1 Tools installed (Node 24.22.1, pnpm 12.28.0 via Corepack, Git, Docker)
+  - [ ] 1.2 Root package.json
+  - [ ] 1.3 Workspaces (apps/api, apps/web, packages/shared)
+  - [ ] 1.4 .gitignore and .editorconfig
+  - [ ] 1.5 TypeScript base config
+  - [ ] 1.6 Prettier and ESLint
+  - [ ] 1.7 Husky, lint-staged, commitlint
+  - [ ] 1.8 Docker basics; Postgres via compose
+  - [ ] 1.9 Redis, RabbitMQ, Mailpit; .env
+  - [ ] 1.10 README and M1 review
 - [ ] M2: Express skeleton (env config, logger, errors, helmet/CORS, /health, first test)
 - [ ] M3: Sequelize, migrations, User model, seeds
 
@@ -69,6 +79,7 @@
 | 2026-12-09 | Project roles ADMIN, MEMBER, GUEST (guest can view and comment) | Matches the design, which says Guest where the reference has VIEWER |
 | 2026-12-09 | Feature-based API folders: route → validate → controller → service → model | Keeps HTTP separate from business rules; testable |
 | 2026-12-09 | Add infrastructure only when a feature needs it | Avoids premature complexity |
+| 2026-12-09 | Node 24 LTS; pnpm 12.28.0 installed via Corepack | Current LTS with long support; Corepack keeps one pinned pnpm version for everyone |
 
 ## Code map
 _(Filled in as files are created.)_
@@ -78,6 +89,7 @@ _(Filled in as files are created.)_
 
 ## Review notes
 _(Recurring mistakes and lessons go here.)_
+- Re-read commands before running them (typo "hello-worlf"); use Conventional Commit messages (first commit was "initial commit").
 
 ## Open questions
 - Private project you can't see: return 404 (hides that it exists) or show the design's "No access" screen?
