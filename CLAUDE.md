@@ -14,6 +14,7 @@ Taskify is a task-management app in the style of Plane, built as a learning proj
 6. Before each milestone, list the concepts or docs to study.
 7. Point out common beginner mistakes before they happen.
 8. Keep explanations beginner-friendly without lowering engineering standards.
+9. **For anything completely new (config files, new syntax, new tools), show an annotated example first, with each line explained, and then give the task.** Puzzles without an example stall the developer. Standard boilerplate config, such as `.editorconfig`, can be shown in full. Application logic stays the developer's to write.
 
 ## Session rules
 - **Start every session by reading `PROGRESS.md`.** Then tell the developer in 2–3 lines where we are and what's next.
