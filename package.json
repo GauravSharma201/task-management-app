@@ -1,0 +1,9 @@
+{
+  "name": "taskify",
+  "description": "A task-management application",
+  "private":true,
+  "license": "UNLICENSED",
+  "engines":{"node":">=24"},
+  "packageManager": "pnpm@12.28.0",
+  "type": "module"
+}
