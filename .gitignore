@@ -1,0 +1,19 @@
+# DEPENDENCIES
+node_modules/
+
+#SECRETS
+.env*
+
+# BUILD OUTPUTS
+dist/
+.next/
+
+#COVERAGE
+coverage/
+
+#LOGS
+*.log
+
+#OS FILES
+Thumbs.db
+.DS_Store
