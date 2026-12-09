@@ -2,14 +2,14 @@
 
 ## Current status
 - **Phase:** 0 (Foundations)
-- **Milestone:** M1, Step 1.2 (root package.json)
-- **Next task:** create the root package.json and pin pnpm with the `packageManager` field.
+- **Milestone:** M1, Step 1.3 (workspaces)
+- **Next task:** create apps/api, apps/web and packages/shared, and link them with pnpm-workspace.yaml.
 
 ## Roadmap
 **Phase 0: Foundations**
 - [ ] M1: Monorepo, tooling and the Docker dev stack
   - [x] 1.1 Tools installed (Node 24.22.1, pnpm 12.28.0 via Corepack, Git, Docker)
-  - [ ] 1.2 Root package.json
+  - [x] 1.2 Root package.json
   - [ ] 1.3 Workspaces (apps/api, apps/web, packages/shared)
   - [ ] 1.4 .gitignore and .editorconfig
   - [ ] 1.5 TypeScript base config
@@ -84,12 +84,15 @@
 ## Code map
 _(Filled in as files are created.)_
 - `CLAUDE.md`: mentor rules and session rules for Claude. Loaded automatically every session.
+- `package.json`: root coordinator (pnpm pinned, Node >=24, ESM, private).
 - `backend/` and `frontend/`: empty placeholders, to be restructured into `apps/api` and `apps/web` in M1.
 - `../db-schema/schema.prisma`, `../sample-implementation-user-roles-and-permissions/`: reference only.
 
 ## Review notes
 _(Recurring mistakes and lessons go here.)_
-- Re-read commands before running them (typo "hello-worlf"); use Conventional Commit messages (first commit was "initial commit").
+- Commit messages: use "<type>: <imperative verb> <what>"; one change per commit (git add <file>, not "git add ."). Repeated twice.
+- Re-read commands/messages before Enter (typos: "hello-worlf", "mart").
+- When copying an example, replace its values with ours (copied engines ">=20").
 
 ## Open questions
 - Private project you can't see: return 404 (hides that it exists) or show the design's "No access" screen?
